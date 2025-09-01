@@ -1,0 +1,50 @@
+/* Outer wrapper (centers carousel) */
+.carousel-outer {
+  width: 100%;
+  max-width: 1200px; // keep it centered
+  margin: 0 auto;
+  padding: 20px;
+  background: #f8f9fa;
+}
+
+/* Inner wrapper (adds shadow, rounded corners) */
+.carousel-inner {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* Swiper custom styles */
+.custom-swiper {
+  width: 100%;
+  height: 500px; // adjust height
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; // makes images scale nicely
+    display: block;
+  }
+}
+
+/* Swiper navigation arrows */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #fff !important; // arrow color
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+
+  &::after {
+    font-size: 20px;
+    font-weight: bold;
+  }
+}
+
+.swiper-button-next {
+  right: 20px;
+}
+.swiper-button-prev {
+  left: 20px;
+}
